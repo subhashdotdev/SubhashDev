@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ffbd39;   /* Amber Highlight */
+  --color-darkBg: #000000;    /* Black background */
+  --color-darkCard: #1a1a1a;  /* Dark Gray card */
+  --color-darken: #232931;    /* Dark Slate */
+  --font-sans: 'Poppins', 'Arial', 'sans-serif';
+}
+
+/* Custom scrollbar to match the amber/gold accent theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #ffbd39;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e0a32e;
+}
+
+/* Smooth Scrolling styling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #000000;
+  color: #a1a1aa; /* text-gray-400 */
+}
