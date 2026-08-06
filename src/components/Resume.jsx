@@ -310,7 +310,7 @@ const Resume = () => {
           <div className="w-24 h-[2px] bg-primary mx-auto mt-5" />
 
           <a
-            href="https://drive.google.com/file/d/1BZjmkOOurXa3BazThwx5mMI1S1UBShMr/view?usp=sharing"
+            href="https://drive.google.com/file/d/1svAmsJqxmCzfR2LD9yzZ6-BflFlS6dxS/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="

@@ -33,7 +33,7 @@ const Projects = () => {
         'GCP'
       ],
       github:
-        'https://github.com/subhashdotdev/HealthCare-Research-Backend.git',
+        'https://github.com/S5432',
       demo:
         'https://www.loom.com/share/d950aad4cdaa4afd9503beffab8d5fd7',
     },
@@ -46,7 +46,7 @@ const Projects = () => {
         'from-amber-950/20 via-zinc-950 to-black',
       tags: ['Generative AI', 'RAG System', 'LangChain', 'Graph DataBase', 'VectorDB', 'Python', 'GCP'],
       github:
-        'https://github.com/subhashdotdev/Music-News-Rag-Chatbot.git',
+        'https://github.com/S5432',
       demo:
         'https://www.loom.com/share/10e3b2a0e0a542529e282566ad371423',
     },
@@ -59,7 +59,7 @@ const Projects = () => {
         'from-green-950/20 via-zinc-950 to-black',
       tags: ['Machine Learning', 'Python', 'Scikit-Learn', 'Random Forest', 'AWS', 'MongoDB'],
       github:
-        'https://github.com/subhashdotdev/Vehicle-Insurance-Prediction-Model.git',
+        'https://github.com/S5432',
       demo:
         'htps://www.youtu9WgXcQ',
     },
@@ -72,7 +72,7 @@ const Projects = () => {
         'from-yellow-950/20 via-zinc-950 to-black',
       tags: ['Generative AI', 'RAG System', 'LangChain', 'Python', 'GCP'],
       github:
-        'https://github.com/subhashdotdev/Multilanguage_Medical_Clinic_Support_Chatbot.git',
+        'https://github.com/S5432',
       demo:
         'https://www.loom.com/share/c4ec7f3a1e82494aa169d0c8a96fe720',
     },
@@ -85,7 +85,7 @@ const Projects = () => {
         'from-green-950/20 via-zinc-950 to-black',
       tags: ['Generative AI', 'Multi-Agent AI', 'LangChain', 'LangGraph', 'PostgreSQL', 'Python', 'VectorDB'],
       github:
-        'https://github.com/subhashdotdev/HomeCare_Support_Agentic_System.git',
+        'https://github.com/S5432',
       demo:
         'https://www.loom.com/share/731e1602a59f47ca9063027e291cc6e6',
     },
@@ -338,7 +338,7 @@ const Projects = () => {
           </p>
 
           <a
-            href="https://github.com/subhashdotdev"
+            href="https://github.com/S5432"
             target="_blank"
             rel="noopener noreferrer"
             className="
